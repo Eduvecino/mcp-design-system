@@ -1,0 +1,4 @@
+.mcp-btn { display:inline-flex; gap:8px; align-items:center; justify-content:center; padding:8px 14px; border-radius:var(--mcp-radius); border:1px solid transparent; font-weight:600; cursor:pointer; transition:transform .06s ease, box-shadow .06s ease; }
+.mcp-btn:active { transform:translateY(1px); }
+.mcp-btn--primary { background:var(--mcp-primary); color:var(--mcp-primary-contrast); }
+.mcp-btn--ghost { background:transparent; color:var(--mcp-text); border-color:rgba(15,23,42,0.06); }

@@ -1,0 +1,14 @@
+:root {
+  --mcp-bg: #ffffff;
+  --mcp-text: #0f172a;
+  --mcp-primary: #0b74de;
+  --mcp-primary-contrast: #ffffff;
+  --mcp-radius: 8px;
+  --mcp-spacing: 12px;
+}
+
+* { box-sizing: border-box; }
+body { margin:0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--mcp-bg); color:var(--mcp-text); }
+
+.app-shell { padding: 32px; max-width: 920px; margin: 0 auto; }
+.demo-row { display:flex; gap:16px; align-items:center; margin-top:16px; }

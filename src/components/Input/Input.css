@@ -1,0 +1,2 @@
+.mcp-input { padding:10px 12px; border-radius:var(--mcp-radius); border:1px solid rgba(15,23,42,0.08); background:transparent; color:var(--mcp-text); outline:none; }
+.mcp-input:focus { box-shadow:0 0 0 4px rgba(11,116,222,0.08); border-color:var(--mcp-primary); }
